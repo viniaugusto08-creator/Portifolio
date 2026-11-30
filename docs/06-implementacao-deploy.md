@@ -138,8 +138,8 @@ git add . && git commit -m "chore: atualiza contato" && git push
 Abra `index.html`, procure `<!-- CONTATO -->`. Cada link tem o padrão:
 
 ```html
-<a class="contact__link" href="mailto:contato@viniciusrodrigues.dev" data-placeholder="email">
-  <span>contato@viniciusrodrigues.dev</span>
+<a class="contact__link" href="mailto:vini.augusto08@gmail.com" data-placeholder="email">
+  <span>vini.augusto08@gmail.com</span>
 </a>
 ```
 

@@ -357,7 +357,7 @@ MEI ativo (serviços de TI) · disponível para novos projetos
 
 | Canal | Valor |
 |-------|-------|
-| E-mail | `{{P1: contato@…}}` |
+| E-mail | `{{P1: vini.augusto08@…}}` |
 | WhatsApp | `{{P1: +55 11 …}}` |
 | LinkedIn | `{{P1: linkedin.com/in/…}}` |
 | GitHub | `{{P1: github.com/…}}` |
