@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-qa",
+  "private": true,
+  "type": "module",
+  "description": "Harness de QA do portfólio: screenshots, acessibilidade e validação.",
+  "scripts": {
+    "qa": "node qa.mjs",
+    "a11y": "node a11y.mjs",
+    "html": "html-validate ../../index.html ../../curriculo.html ../../404.html"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "html-validate": "^9.7.1",
+    "puppeteer-core": "^23.11.1"
+  }
+}

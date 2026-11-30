@@ -1,0 +1,16 @@
+# ambiente de QA local (node_modules, screenshots)
+.qa/
+tools/qa/node_modules/
+tools/qa/shots/
+
+# dependências
+node_modules/
+
+# sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# material de origem (não versionado)
+Sobremim.txt
+Prompt-initial.md

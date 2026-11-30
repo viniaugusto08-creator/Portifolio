@@ -1,0 +1,659 @@
+[
+  {
+    "slug": "brittany-chiang",
+    "name": "Brittany Chiang",
+    "url": "https://brittanychiang.com/",
+    "status": 200,
+    "ok": true,
+    "bytes": 62980,
+    "ms": 541,
+    "lang": "en",
+    "title": "Brittany Chiang",
+    "description": "Brittany Chiang is a software engineer who builds accessible, inclusive products and digital experiences for the web.",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Brittany Chiang"
+      },
+      {
+        "tag": "h2",
+        "text": "Frontend Engineer"
+      },
+      {
+        "tag": "h2",
+        "text": "About"
+      },
+      {
+        "tag": "h2",
+        "text": "Experience"
+      },
+      {
+        "tag": "h2",
+        "text": "Projects"
+      },
+      {
+        "tag": "h2",
+        "text": "Writing"
+      },
+      {
+        "tag": "h3",
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo"
+      },
+      {
+        "tag": "h3",
+        "text": "Lead Engineer · Upstatement Senior Engineer Engineer"
+      },
+      {
+        "tag": "h3",
+        "text": "UI Engineer Co-op · Apple"
+      },
+      {
+        "tag": "h3",
+        "text": "Developer · Scout Studio"
+      },
+      {
+        "tag": "h3",
+        "text": "Software Engineer Co-op · Starry"
+      },
+      {
+        "tag": "h3",
+        "text": "Creative Technologist Co-op · MullenLowe U.S."
+      },
+      {
+        "tag": "h3",
+        "text": "Build a Spotify Connected App"
+      },
+      {
+        "tag": "h3",
+        "text": "Spotify Profile"
+      },
+      {
+        "tag": "h3",
+        "text": "Halcyon Theme"
+      },
+      {
+        "tag": "h3",
+        "text": "brittanychiang.com (v4)"
+      },
+      {
+        "tag": "h3",
+        "text": "Welcome to the AI Parade"
+      },
+      {
+        "tag": "h3",
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them"
+      },
+      {
+        "tag": "h3",
+        "text": "Integrating Algolia Search with WordPress Multisite"
+      },
+      {
+        "tag": "h3",
+        "text": "Building a Headless Mobile App CMS From Scratch"
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "cls": "mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24",
+        "label": "About me"
+      },
+      {
+        "id": "experience",
+        "cls": "mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24",
+        "label": "Work experience"
+      },
+      {
+        "id": "projects",
+        "cls": "mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24",
+        "label": "Selected projects"
+      },
+      {
+        "id": "writing",
+        "cls": "mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24",
+        "label": "Blog posts"
+      }
+    ],
+    "sectionCount": 4,
+    "navLinks": [
+      {
+        "href": "#about",
+        "text": "About"
+      },
+      {
+        "href": "#experience",
+        "text": "Experience"
+      },
+      {
+        "href": "#projects",
+        "text": "Projects"
+      }
+    ],
+    "counts": {
+      "img": 9,
+      "imgWithAlt": 9,
+      "scripts": 10,
+      "css": 1
+    },
+    "scripts": [
+      "/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "/_next/static/chunks/webpack-880e48e2fc817058.js",
+      "/_next/static/chunks/framework-2c79e2a64abdb08b.js",
+      "/_next/static/chunks/main-342b3f0888afe918.js",
+      "/_next/static/chunks/pages/_app-d62a091086763b0a.js",
+      "/_next/static/chunks/664-09cd891ecc3af1d0.js",
+      "/_next/static/chunks/674-8fa45ca8be26b398.js",
+      "/_next/static/chunks/pages/index-6ba611d8c7cb61c9.js",
+      "/_next/static/rzg-EdpZux_0A8Wb2A_Jj/_buildManifest.js",
+      "/_next/static/rzg-EdpZux_0A8Wb2A_Jj/_ssgManifest.js"
+    ],
+    "css": [
+      "/_next/static/css/1205f04d95fac248.css"
+    ],
+    "flags": {
+      "darkModeToggle": false,
+      "printResume": true,
+      "pdf": true,
+      "filterTabs": false,
+      "timeline": false,
+      "terminal": false,
+      "i18n": true,
+      "animationLib": false,
+      "threeD": false,
+      "cssFramework": true,
+      "staticGenerator": true,
+      "blog": true,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": false,
+      "openGraph": true,
+      "contactForm": false,
+      "projectCards": true,
+      "metrics": true
+    }
+  },
+  {
+    "slug": "adham-dannaway",
+    "name": "Adham Dannaway",
+    "url": "https://www.adhamdannaway.com/",
+    "status": 502,
+    "ok": false,
+    "bytes": 552,
+    "ms": 1243,
+    "lang": null,
+    "title": "502 Bad Gateway",
+    "description": null,
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "502 Bad Gateway"
+      }
+    ],
+    "sections": [],
+    "sectionCount": 0,
+    "navLinks": [],
+    "counts": {
+      "img": 0,
+      "imgWithAlt": 0,
+      "scripts": 0,
+      "css": 0
+    },
+    "scripts": [],
+    "css": [],
+    "flags": {
+      "darkModeToggle": false,
+      "printResume": false,
+      "pdf": false,
+      "filterTabs": false,
+      "timeline": false,
+      "terminal": false,
+      "i18n": false,
+      "animationLib": false,
+      "threeD": false,
+      "cssFramework": false,
+      "staticGenerator": false,
+      "blog": false,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": false,
+      "openGraph": false,
+      "contactForm": false,
+      "projectCards": false,
+      "metrics": false
+    }
+  },
+  {
+    "slug": "robby-leonardi",
+    "name": "Robby Leonardi",
+    "url": "https://www.robbyleonardi.com/interactive-resume/",
+    "ok": false,
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "slug": "tobias-van-schneider",
+    "name": "Tobias van Schneider",
+    "url": "https://vanschneider.com/",
+    "ok": false,
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "slug": "bruno-simon",
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com/",
+    "status": 200,
+    "ok": true,
+    "bytes": 58858,
+    "ms": 747,
+    "lang": "en",
+    "title": "Bruno's",
+    "description": "Bruno Simon's creative portfolio",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Three.js"
+      },
+      {
+        "tag": "h2",
+        "text": "Three.js Journey"
+      },
+      {
+        "tag": "h2",
+        "text": "Devlogs"
+      },
+      {
+        "tag": "h2",
+        "text": "Source code"
+      },
+      {
+        "tag": "h2",
+        "text": "Musics"
+      },
+      {
+        "tag": "h2",
+        "text": "Some more links"
+      }
+    ],
+    "sections": [],
+    "sectionCount": 0,
+    "navLinks": [],
+    "counts": {
+      "img": 44,
+      "imgWithAlt": 0,
+      "scripts": 2,
+      "css": 1
+    },
+    "scripts": [
+      "https://www.googletagmanager.com/gtag/js?id=G-JMSN30BQ5J",
+      "./assets/index-DZgz1LCb.js"
+    ],
+    "css": [
+      "./assets/index-BM1b7eY0.css"
+    ],
+    "flags": {
+      "darkModeToggle": false,
+      "printResume": false,
+      "pdf": false,
+      "filterTabs": false,
+      "timeline": false,
+      "terminal": false,
+      "i18n": true,
+      "animationLib": false,
+      "threeD": true,
+      "cssFramework": false,
+      "staticGenerator": false,
+      "blog": false,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": false,
+      "openGraph": true,
+      "contactForm": false,
+      "projectCards": false,
+      "metrics": false
+    }
+  },
+  {
+    "slug": "steph-smith",
+    "name": "Steph Smith",
+    "url": "https://stephsmith.io/",
+    "status": 200,
+    "ok": true,
+    "bytes": 38416,
+    "ms": 799,
+    "lang": null,
+    "title": "Steph | Smith - Remote Work, Continuous Growth, and Technology",
+    "description": "Join over 350k people who have read my articles spanning remote work, continuous growth, and technology.",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "- LET'S CONNECT -"
+      }
+    ],
+    "sections": [],
+    "sectionCount": 0,
+    "navLinks": [
+      {
+        "href": "/",
+        "text": "Steph | Smith"
+      },
+      {
+        "href": "#",
+        "text": "Made:"
+      },
+      {
+        "href": "https://internetpipes.com/",
+        "text": "Internet Pipes"
+      },
+      {
+        "href": "https://50daysoffun.kit.com/f24421ca5c",
+        "text": "50 Days of Fun"
+      },
+      {
+        "href": "http://doingcontentright.com/",
+        "text": "My Book"
+      },
+      {
+        "href": "https://doingtimeright.com/",
+        "text": "My Protocol"
+      },
+      {
+        "href": "https://eunoia.world",
+        "text": "Eunoia"
+      },
+      {
+        "href": "https://begreat.me",
+        "text": "MYGA"
+      },
+      {
+        "href": "https://femake.tech",
+        "text": "FeMake"
+      },
+      {
+        "href": "https://nomadhubb.com",
+        "text": "nomad(hubb)"
+      },
+      {
+        "href": "#",
+        "text": "More:"
+      },
+      {
+        "href": "/open",
+        "text": "Open"
+      },
+      {
+        "href": "https://keeplearning.buzzsprout.com/",
+        "text": "Podcast"
+      },
+      {
+        "href": "/books",
+        "text": "Books"
+      },
+      {
+        "href": "https://unsplash.com/@stephsmith",
+        "text": "Photos"
+      },
+      {
+        "href": "/travel",
+        "text": "Travel"
+      },
+      {
+        "href": "/covid-resources",
+        "text": "COVID Resources"
+      },
+      {
+        "href": "/amplify",
+        "text": "Scholarships"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "https://blog.stephsmith.io",
+        "text": "Blog"
+      }
+    ],
+    "counts": {
+      "img": 63,
+      "imgWithAlt": 0,
+      "scripts": 15,
+      "css": 4
+    },
+    "scripts": [
+      "site/jquery-3.3.1.js",
+      "/site/tooltip.js",
+      "/site/opendata.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.4.0/Chart.min.js",
+      "https://npmcdn.com/js-alert/dist/jsalert.min.js",
+      "https://www.googletagmanager.com/gtag/js?id=G-3ZL3ZGHSRQ",
+      "https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js",
+      "https://www.googletagmanager.com/gtag/js?id=UA-123737263-1",
+      "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "/site/popper.js"
+    ],
+    "css": [
+      "/styles/social.css",
+      "/styles/bootstrap.css",
+      "/styles/stephsmith.css",
+      "/styles/stephsmith.css"
+    ],
+    "flags": {
+      "darkModeToggle": false,
+      "printResume": false,
+      "pdf": false,
+      "filterTabs": false,
+      "timeline": false,
+      "terminal": false,
+      "i18n": true,
+      "animationLib": false,
+      "threeD": false,
+      "cssFramework": true,
+      "staticGenerator": false,
+      "blog": true,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": false,
+      "openGraph": false,
+      "contactForm": true,
+      "projectCards": false,
+      "metrics": true
+    }
+  },
+  {
+    "slug": "josh-comeau",
+    "name": "Josh W. Comeau",
+    "url": "https://www.joshwcomeau.com/",
+    "status": 200,
+    "ok": true,
+    "bytes": 137533,
+    "ms": 430,
+    "lang": "en",
+    "title": "Josh W. Comeau",
+    "description": "Friendly articles and tutorials for front-end web developers. ❤️",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Josh W Comeau homepage"
+      },
+      {
+        "tag": "h2",
+        "text": "Articles and Tutorials"
+      },
+      {
+        "tag": "h2",
+        "text": "Browse By Category"
+      },
+      {
+        "tag": "h2",
+        "text": "Popular Content"
+      },
+      {
+        "tag": "h2",
+        "text": "Browse By Category"
+      },
+      {
+        "tag": "h2",
+        "text": "Interactive Courses"
+      },
+      {
+        "tag": "h2",
+        "text": "General"
+      }
+    ],
+    "sections": [
+      {
+        "id": null,
+        "cls": "n1yknzbp",
+        "label": null
+      },
+      {
+        "id": null,
+        "cls": null,
+        "label": null
+      },
+      {
+        "id": null,
+        "cls": "sr4thyc",
+        "label": null
+      }
+    ],
+    "sectionCount": 3,
+    "navLinks": [
+      {
+        "href": "/about-josh/",
+        "text": "About"
+      }
+    ],
+    "counts": {
+      "img": 3,
+      "imgWithAlt": 0,
+      "scripts": 16,
+      "css": 3
+    },
+    "scripts": [
+      "/_next/static/chunks/29c633a2-3fb41b165e96d02e.js",
+      "/_next/static/chunks/68969-45c09e24b63b970e.js",
+      "/_next/static/chunks/main-app-1b6dbe0b0f52752f.js",
+      "/_next/static/chunks/51985-c86b1627b5c25be4.js",
+      "/_next/static/chunks/77970-98a7f21e1d177590.js",
+      "/_next/static/chunks/55897-a3ebb47a0342fab4.js",
+      "/_next/static/chunks/97347-8ad9d4bca62ff340.js",
+      "/_next/static/chunks/app/layout-0bb1d1dc44a6fea9.js",
+      "/_next/static/chunks/47541-58fc4c7047f78772.js",
+      "/_next/static/chunks/app/not-found-d4a00c321e7347ca.js"
+    ],
+    "css": [
+      "/_next/static/css/5f479326fc7a6aa8.css",
+      "/_next/static/css/0960baa2b77f6a2b.css",
+      "/_next/static/css/434428d33f2499ac.css"
+    ],
+    "flags": {
+      "darkModeToggle": true,
+      "printResume": false,
+      "pdf": false,
+      "filterTabs": true,
+      "timeline": true,
+      "terminal": false,
+      "i18n": true,
+      "animationLib": false,
+      "threeD": false,
+      "cssFramework": false,
+      "staticGenerator": true,
+      "blog": true,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": false,
+      "openGraph": true,
+      "contactForm": true,
+      "projectCards": true,
+      "metrics": true
+    }
+  },
+  {
+    "slug": "lee-robinson",
+    "name": "Lee Robinson",
+    "url": "https://leerob.com/",
+    "status": 200,
+    "ok": true,
+    "bytes": 801569,
+    "ms": 1014,
+    "lang": "en",
+    "title": "Lee Robinson",
+    "description": "Developer and writer.",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "@ leerob"
+      },
+      {
+        "tag": "h2",
+        "text": "Notes"
+      },
+      {
+        "tag": "h2",
+        "text": "Blogs"
+      }
+    ],
+    "sections": [
+      {
+        "id": null,
+        "cls": "bio-section",
+        "label": "Biography"
+      },
+      {
+        "id": null,
+        "cls": null,
+        "label": "notes-heading"
+      },
+      {
+        "id": null,
+        "cls": null,
+        "label": "blogs-heading"
+      }
+    ],
+    "sectionCount": 3,
+    "navLinks": [],
+    "counts": {
+      "img": 0,
+      "imgWithAlt": 0,
+      "scripts": 10,
+      "css": 2
+    },
+    "scripts": [
+      "/_next/static/immutable/chunks/2u5g5_6xdhh43.js",
+      "/_next/static/immutable/chunks/1vbznk3jrx-n3.js",
+      "/_next/static/immutable/chunks/3b4rsf2h6v9wn.js",
+      "/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+      "/_next/static/immutable/chunks/3f-qrj4luir_r.js",
+      "/_next/static/immutable/chunks/3kkprwua9gky4.js",
+      "/_next/static/immutable/chunks/35ea3g8dwkj1_.js",
+      "/_next/static/immutable/chunks/2txydpmrmjtii.js",
+      "/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "/_next/static/immutable/chunks/0yjnnheapqu5l.js"
+    ],
+    "css": [
+      "/_next/static/immutable/chunks/0lg6netu0p206.css",
+      "/_next/static/immutable/chunks/0ml48itfnmcoe.css"
+    ],
+    "flags": {
+      "darkModeToggle": true,
+      "printResume": false,
+      "pdf": false,
+      "filterTabs": false,
+      "timeline": false,
+      "terminal": false,
+      "i18n": true,
+      "animationLib": false,
+      "threeD": false,
+      "cssFramework": false,
+      "staticGenerator": true,
+      "blog": true,
+      "testimonials": false,
+      "caseStudyLinks": false,
+      "structuredData": true,
+      "openGraph": true,
+      "contactForm": true,
+      "projectCards": true,
+      "metrics": true
+    }
+  }
+]

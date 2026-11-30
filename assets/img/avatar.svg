@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 296" width="296" height="296" role="img" aria-label="Monograma V de Vinicius Augusto Rodrigues">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3EE0C4"/>
+      <stop offset="1" stop-color="#F6B75B"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0v26" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="296" height="296" rx="54" fill="#0B1218"/>
+  <rect width="296" height="296" rx="54" fill="url(#grid)"/>
+  <path d="M88 92l60 108 60-108" fill="none" stroke="#E8EFF5" stroke-width="17" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M88 92h17M191 92h17" stroke="#3EE0C4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="86" y="214" width="124" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="88" y="252" font-family="Consolas, ui-monospace, monospace" font-size="17" fill="#8CA0B0" letter-spacing="3">V.A.R.</text>
+  <circle cx="214" cy="250" r="4" fill="#3EE0C4"/>
+</svg>

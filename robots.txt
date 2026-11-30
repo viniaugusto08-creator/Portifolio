@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Documentação e pesquisa não fazem parte do site publicado
+Disallow: /docs/
+Disallow: /research/
+
+# Substitua pela URL final depois de publicar
+Sitemap: https://viniaugusto08-creator.github.io/Portifolio/sitemap.xml
